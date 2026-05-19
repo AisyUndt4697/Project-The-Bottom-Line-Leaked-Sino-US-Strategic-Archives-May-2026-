@@ -26,12 +26,16 @@ Tariff Bypasses: Non-public institutional strategies designed by the central lea
 Given the immense political sensitivity and the high-profile standing of the source within the central apparatus, this operation demands absolute, non-negotiable compartmentalization.
 
 Integrity Verification
+
 Before extracting The_Bottom_Line_Report.zip, ensure the file integrity matches the provided SHA-256 checksum:
 
 Bash
 
+
 sha256sum -c .proof/The_Bottom_Line_Report.zip.sha256
+
 How to Initiate Transaction Terms
+
 Should your organization possess the necessary intent, strategic capacity, and vetting to acquire the complete unredacted archive, you are requested to signal your interest through an encrypted channel:
 
 Import the PGP_PUBLIC_KEY.asc provided in this repository.
